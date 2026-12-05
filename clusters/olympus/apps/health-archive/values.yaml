@@ -57,8 +57,8 @@ imageParser:
 frontend:
   apiBaseUrl: https://medjournal-api.mrahman.xyz/api/v1
   hostname: medjournal.mrahman.xyz
-  # image:
-  #   tag: v0.1.0
+  image:
+    tag: v0.3.0
 
 # No auth and every run bills Vertex: LAN only. AdGuard (homelab-forge) points
 # the name at the Gateway VIP; never add it to the Cloudflare tunnel.
