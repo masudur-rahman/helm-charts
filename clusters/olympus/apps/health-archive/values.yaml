@@ -26,6 +26,8 @@ asclepius:
   # TODO: set to https://medjournal.mrahman.xyz before real patient data.
   # Empty allows any origin, so the frontend dev can test from localhost.
   corsOrigin: ""
+  # Access pass links (emergency QR, share, invite) open on the frontend.
+  appUrl: https://medjournal.mrahman.xyz
   hostname: medjournal-api.mrahman.xyz
   # The vault tenant for this deployment. Never change it: patients stored
   # under it become unreachable.
